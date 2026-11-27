@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>telamox — about</title>
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #dcdcd8;
+    --accent: #3b5e3f;
+    --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+    --serif: Georgia, "Times New Roman", Times, serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212;
+      --text: #e0e0e0;
+      --muted: #888;
+      --border: #2a2a2a;
+      --accent: #8fbc8f;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: var(--mono);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 15px;
+    padding: 40px 20px;
+  }
+
+  .page {
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: 2rem;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+
+  .subtitle {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  .bio {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    line-height: 1.75;
+    margin: 0 0 40px;
+    max-width: 48ch;
+  }
+
+  .bio a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  h2 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: 1.2rem;
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .links {
+    list-style: none;
+    margin: 0 0 40px;
+    padding: 0;
+  }
+
+  .links li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 10px 0;
+    border-bottom: 1px dotted var(--border);
+  }
+
+  .links li:last-child {
+    border-bottom: none;
+  }
+
+  .links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+
+  .links a:hover {
+    border-bottom-color: var(--accent);
+  }
+
+  .links span {
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-family: var(--mono);
+  }
+
+  .note {
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-left: 2px solid var(--border);
+    padding-left: 16px;
+    margin: 0 0 40px;
+    line-height: 1.7;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  footer a {
+    color: var(--muted);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 24px 16px; }
+    h1 { font-size: 1.6rem; }
+    .links li { flex-direction: column; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <header>
+    <h1>telam0x</h1>
+    <p class="subtitle">professional larper</p>
+  </header>
+
+  <p class="bio">
+    i make small tools and websites. most of them start as a “wouldn’t it be funny if…” and end up as a finished thing I actually use. right now I’m spending most of my time on <a href="https://github.com/telamox/wtvthehell">dropvault</a>,(its private btw, link wont work!) a little file-sharing experiment (of just one single file lmao) , and poking at whatever language or framework catches my attention that week
+  </p>
+
+  <h2>elsewhere</h2>
+  <ul class="links">
+    <li>
+      <a href="https://github.com/telamox">GitHub</a>
+      <span>code, mostly half-finished</span>
+    </li>
+    <li>
+      <a href="https://steamcommunity.com/id/femboysinparis">Steam</a>
+      <span>i do be gaming</span>
+    </li>
+    <li>
+      <a href="https://www.instagram.com/_tlmx/">Instagram</a>
+      <span>IG is the BEST way to reach me (yeah i doomscroll)</span>
+    </li>
+    <li>
+      <a href="mailto:telamox@proton.me">telamox@proton.me</a>
+      <span>email is *second* best way to reach me</span>
+    </li>
+  </ul>
+
+  <h2>what I'm doing now</h2>
+  <p class="note">
+  i am trying out gmod posing and animation currently, and i just finished the dropvault OAuth stuff, i need more ideas lowk
+  </p>
+
+  <footer>
+    <span>&copy; 2026 telamox</span>
+    <span>hosted on <a href="https://pages.github.com">github pages</a></span>
+  </footer>
+</div>
+
+</body>
+</html>
